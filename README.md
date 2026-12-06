@@ -26,7 +26,7 @@ Pour ce projet, j'ai testé différents types de récepteurs GNSS pour trouver c
 - les récepteurs avec IMU (centrale inertielle gyroscope/accéléromètre)comme le Ublox ZED-F9R ou le Navspark PX1175DR ne sont pas utilisables sur un piéton car il faut une installation fixe sur un châssis, on ne peut pas encore tirer parti de cette option en cas de perte de signal GNSS (tunnels etc)
 - Navspark PX1122R: récepteur L1 L2, moins cher mais aussi peu moins sensible que les Ublox. Le prix de 50$ est attractif mais le port a 94$ est excessif, pas de port USB ce qui oblige a ressouder le câblage pour le configurer, le positionnement est correct.
 - Bynav M10: je ne suis pas arrivé a l'utiliser car il fonctionne en 5 volts et le logiciel de configuration en ligne de commande limite utilisable et peu complet niveau options.
-  Je n'ai pas testé les Unicom UM980 ni les Mosaic X5
+  Je n'ai pas testé les Unicom UM980 ni les Mosaic X5 lais ce sont des récepteur validés sur d'autres projets RTK.
    
    [Video COMPARE THE UBLOX ZED-F9P VS ZED-X20P](https://www.youtube.com/watch?v=RUgDCJcdhyc)
    
@@ -36,9 +36,10 @@ L'antenne Beitian BT-560 est aussi une alternative moins couteuse à 34 euros, e
 
 
 
-Voici la liste des pièces des différents projets, dans le GNSS store on a le choix pour le ZED-F9P entre les fréquences L1/L2 et L1/L5, le L1/L5 est censé être plus robuste en milieu urbain ou foret mais pour une meilleure compatibilité avec le réseau Centipede le L1 L2 est recommandé sauf si vous avez une station L1 L5 près de chez vous. On peut aussi choisir le ZED-X20P qui est en triple fréquence L1 L2 L5, il est un peu plus cher mais offre une meilleure qualité de réception en milieu perturbé et plus de précision en mode DGPS/HAS si il y a une coupure de réseau NTRIP (zone blanches GSM)  
+Voici la liste des pièces des différents projets, dans le GNSS store on a le choix pour le ZED-F9P entre les fréquences L1/L2 et L1/L5, le L1/L5 est censé être plus robuste en milieu urbain ou foret mais pour une meilleure compatibilité avec le réseau Centipede le L1 L2 est recommandé sauf si vous avez une station L1 L5 près de chez vous. 
+On peut aussi choisir le ZED-X20P qui est en quadruple fréquences L1 L2 L5 L6, je recommande celui-ci, il est un peu plus cher mais offre une meilleure qualité de réception en pratique pour notre usage en milieu perturbé (proximité d'immeuble/foret) et plus de précision en mode DGPS/Galileo HAS si il y a une coupure de réseau NTRIP (zone blanches GSM)  
 
-Composants du rover Blue RTK (Boitier plus petit pour poche ou pochette ventrale) Compter 420 euros environ en incluant l'impression 3D du boitier (environ 30 euros chez un imprimeur en ligne comme Tech3D) 
+Composants du rover Blue RTK (Boitier plus petit pour poche ou pochette ventrale, avec les dernières évolutions du projet) Compter 420 euros environ en incluant l'impression 3D du boitier (environ 30 euros chez un imprimeur en ligne comme Tech3D) 
 
 - Récepteur RTK L1/L2/L5 Ublox ZED-X20P de chez [GNSS Store](https://gnss.store/high-precision-rtk-gnss-modules/415-elt0421.html)  229,99 Euros HT/ 282 Euros TTC avec port
 - Antenne L1 L2 L5 Beitian BT 560 performances similaires a la Ublox 34 Euros chez [Aliexpress](https://fr.aliexpress.com/item/32991527632.html) ATTENTION il faut bien choisir la BT560 dans le shop
@@ -52,6 +53,7 @@ Pour elle montage des composants avec un PCB acheter en plus:
 - PCB pour la version avec carte mère (plus simple à monter et plus fiable) 20,40 euros chez [Aisler](https://aisler.net/p/GPDCRTQV)
 - Barrette mâle droit 2,54mm sécable 40pin (https://www.ebay.fr/itm/116002953919?var=416149221180)
 - Connecteur JST XH 2,54mm avec cable silicone pour la batterie et l'interrupteur 1,76 euros chez [Aliexpress](https://fr.aliexpress.com/i/1005007169294004.html)
+- 2 résistances 1/4W 100 K ohms tolérance 1% pour la lecture du niveau de la batterie environ 1,60 euros sur Ebay
 - Visserie et rondelles pour le boitier, Philips m2x10mm tête fraisée + M2x5mm tête plate, rondelle plastique.
 - Chargeur secteur USB-A 2000mAh chez [Aliexpress](https://fr.aliexpress.com/item/1005007473362111.html)
 - Cable USB-C coude 50cm chez [Aliexpress](https://fr.aliexpress.com/item/1005012626094367.html)
